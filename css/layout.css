@@ -1,0 +1,60 @@
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+:root{
+    --txt-color-01: #fc9b0b;        /* Колір основного тексту */
+    --txt-color-02: #ccc;        /* Колір тексту інверсія */
+    --header-color:rgb(232, 232, 240);         /* Колір заголовків*/
+    --lnk-color-01: rgb(216, 80, 11);        /* Колір покликань */
+    --link-hover-02: #f30;       /* Колір при наведенні */
+    --bg-primary-color: #5b5858;    /* Колір основного фону*/
+    --bg-seconde-color:#403e3e;     /* Колір фону 2 */
+    --mob-padding:20px;            /* Відступи до контенту на смартфонах*/
+    --max-width:1600px;
+    --section-padding: 80px;
+    --container-padding: 20px;
+    --border-radius: 12px;
+}
+
+html, body {
+  font-family: "Della Respira", serif;
+  font-weight: 400;
+  font-style: normal;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-size: 16px;                /* Розмір основного тексту*/
+  line-height: 1.4;               /* Міжрядковий інретвал*/
+  font-style: normal;
+  color: var(--txt-color-01);background-color: var(--bg-primary-color);
+}
+
+em, i, .italic {
+    font-style: italic;
+}
+
+h1, h2, h3, h4, h5, h6{
+    font-family:"Firansans" , sans-serif;
+    font-weight: 500;
+    font-style: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: var(--header-color);
+}
+h1{font-size: 2rem ;}
+h2{font-size: 1.5rem;}
+h3{font-size:1.35rem;}
+section{
+padding: var(--section-padding) 0;
+}
+.container{
+max-width: var(--max-width);
+margin: 0 auto;
+padding: 0 var(--container-padding);
+}
+p{
+margin-bottom: 16px;
+color: var(--txt-color-02);
+}
