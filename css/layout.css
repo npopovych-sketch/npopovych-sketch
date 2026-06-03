@@ -1,60 +1,379 @@
-
-*{
-margin:0;
-padding:0;
-box-sizing:border-box;
-}
-:root{
-    --txt-color-01: #fc9b0b;        /* Колір основного тексту */
-    --txt-color-02: #ccc;        /* Колір тексту інверсія */
-    --header-color:rgb(232, 232, 240);         /* Колір заголовків*/
-    --lnk-color-01: rgb(216, 80, 11);        /* Колір покликань */
-    --link-hover-02: #f30;       /* Колір при наведенні */
-    --bg-primary-color: #5b5858;    /* Колір основного фону*/
-    --bg-seconde-color:#403e3e;     /* Колір фону 2 */
-    --mob-padding:20px;            /* Відступи до контенту на смартфонах*/
-    --max-width:1600px;
-    --section-padding: 80px;
-    --container-padding: 20px;
-    --border-radius: 12px;
+[03.06.2026 23:07] Даринка🤍: * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html, body {
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #626262;
+  color: white;
   font-family: "Della Respira", serif;
-  font-weight: 400;
-  font-style: normal;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-size: 16px;                /* Розмір основного тексту*/
-  line-height: 1.4;               /* Міжрядковий інретвал*/
-  font-style: normal;
-  color: var(--txt-color-01);background-color: var(--bg-primary-color);
 }
 
-em, i, .italic {
-    font-style: italic;
+.header {
+  background: #666666;
+  padding: 8px 18px 14px;
 }
 
-h1, h2, h3, h4, h5, h6{
-    font-family:"Firansans" , sans-serif;
-    font-weight: 500;
-    font-style: normal;
-    line-height: 1.2;
-    margin-bottom: 20px;
-    color: var(--header-color);
+.menu-icon {
+  color: #e98b2e;
+  font-size: 28px;
+  line-height: 1;
+  margin-bottom: 4px;
 }
-h1{font-size: 2rem ;}
-h2{font-size: 1.5rem;}
-h3{font-size:1.35rem;}
-section{
-padding: var(--section-padding) 0;
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
-.container{
-max-width: var(--max-width);
-margin: 0 auto;
-padding: 0 var(--container-padding);
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 54px;
+  color: white;
+  line-height: 1;
 }
-p{
-margin-bottom: 16px;
-color: var(--txt-color-02);
+
+.logo span {
+  color: #e98b2e;
+}
+
+.nav {
+  background: #111;
+  padding: 10px 18px;
+  border-radius: 8px;
+  display: flex;
+  gap: 18px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 17px;
+}
+
+.hero {
+  min-height: 560px;
+  background: #626262;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.pattern {
+  height: 75px;
+  background-image: url("../img/Vector 55.png");
+  background-size: cover;
+  background-position: center;
+  margin-bottom: 32px;
+}
+
+.hero h1 {
+  color: #111;
+  font-size: 36px;
+  margin-bottom: 32px;
+  font-weight: 700;
+}
+
+.hero-big {
+  font-size: 28px;
+  letter-spacing: 3px;
+  margin-bottom: 28px;
+  color: white;
+}
+
+.orange-small {
+  color: #f39a33;
+  font-size: 14px;
+  font-weight: 700;
+  margin-top: 32px;
+}
+
+.lips-left {
+  position: absolute;
+  left: 20px;
+  bottom: 40px;
+  width: 78px;
+}
+
+.section {
+  min-height: 650px;
+  background: #626262;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 90px 20px;
+}
+
+.second h2 {
+  color: #0d0d0d;
+  font-size: 34px;
+  margin-bottom: 30px;
+}
+
+.second p {
+  color: #d7d060;
+  font-size: 26px;
+  line-height: 1.1;
+  margin-bottom: 55px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+}
+
+.cards img {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 0 18px rgba(0,0,0,0.45);
+}
+
+.lips-right {
+  position: absolute;
+  right: -20px;
+  bottom: 170px;
+  width: 120px;
+  opacity: 0.75;
+}
+
+.meaning h2 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 48px;
+  line-height: 1.25;
+  margin-bottom: 70px;
+}
+
+.pink {
+  color: #ff00d4;
+}
+
+.italic {
+  font-style: italic;
+  font-weight: 900;
+}
+
+.white-light {
+  color: white;
+  font-weight: 400;
+}
+
+.nike-title {
+  font-family: "Playfair Display", serif;
+  color: #e98b2e;
+  font-size: 76px;
+  font-weight: 900;
+}
+
+.white {
+  color: white;
+  font-family: "Della Respira", serif;
+  font-size: 48px;
+}
+
+.meaning p {
+  position: relative;
+  z-index: 2;
+  font-size: 23px;
+  font-weight: 700;
+  color: white;
+}
+
+.meaning p span {
+  color: #ff00d4;
+}
+
+.light {
+  position: absolute;
+  width: 580px;
+  height: 120px;
+  background: radial-gradient(ellipse, rgba(255,255,255,0.85), rgba(255,255,255,0.2), transparent 70%);
+  left: 50%;
+  top: 360px;
+  transform: translateX(-50%);
+  filter: blur(8px);
+}
+
+.energy {
+  min-height: 700px;
+  text-align: left;
+  padding: 70px 55px;
+}
+
+.energy h2 {
+  text-align: center;
+  font-size: 52px;
+  line-height: 1.25;
+  color: #ffe7d4;
+  margin-bottom: 150px;
+}
+
+.energy h2 span {
+  color: #e98b2e;
+  background: linear-gradient(90deg, #f5a0df, #f3a6dd);
+  padding: 0 18px;
+  border-radius: 0 28px 28px 0;
+}
+
+.energy h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 46px;
+  font-weight: 900;
+}
+
+.feel {
+  color: #ff9a3b;
+}
+
+.repeat {
+  color: #f4a3df;
+  text-align: right;
+  margin-top: 80px;
+}
+
+.live {
+  color: #ff9a3b;
+  text-align: center;
+  margin-top: 100px;
+}
+
+.footer {
+  min-height: 700px;
+  background: #000;
+  position: relative;
+  padding: 10px 22px 45px;
+  overflow: hidden;
+}
+
+.pro-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 45px;
+}
+
+.pro-text span {
+  font-family: "Playfair Display", serif;
+  font-size: 110px;
+  font-weight: 900;
+  color: rgba(255,255,255,0.14);
+  line-height: 1;
+}
+
+.footer-bottom {
+  position: absolute;
+  left: 22px;
+  right: 22px;
+  bottom: 35px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.footer-left p {
+  color: white;
+[03.06.2026 23:07] Даринка🤍: font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.footer-left a {
+  color: #f3a04a;
+}
+
+.footer-left ul {
+  list-style: none;
+  font-family: "Montserrat", sans-serif;
+  font-size: 11px;
+  font-weight: 800;
+  line-height: 2;
+}
+
+.footer-right {
+  text-align: left;
+}
+
+.footer-right p {
+  font-family: "Montserrat", sans-serif;
+  font-size: 13px;
+}
+
+.socials {
+  display: flex;
+  gap: 18px;
+  font-family: "Montserrat", sans-serif;
+  font-size: 20px;
+  margin: 8px 0 45px;
+}
+
+.barcode {
+  width: 160px;
+  height: 80px;
+  background: #e6e6e6;
+  border-radius: 45px;
+  padding: 16px 22px;
+  color: black;
+  text-align: center;
+}
+
+.bars {
+  height: 32px;
+  background: repeating-linear-gradient(
+    90deg,
+    black 0 3px,
+    transparent 3px 7px,
+    black 7px 9px,
+    transparent 9px 13px
+  );
+}
+
+.barcode p {
+  color: black;
+  font-size: 12px;
+  letter-spacing: 8px;
+  margin-top: 4px;
+}
+
+@media (max-width: 700px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 42px;
+  }
+
+  .nav {
+    gap: 8px;
+    padding: 8px;
+  }
+
+  .nav a {
+    font-size: 12px;
+  }
+
+  .cards {
+    gap: 25px;
+  }
+
+  .energy h2 {
+    font-size: 36px;
+  }
+
+  .footer-bottom {
+    position: static;
+    margin-top: 50px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 35px;
+  }
 }
